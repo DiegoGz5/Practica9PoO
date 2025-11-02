@@ -1,6 +1,7 @@
-public class Extraterrestre extends Personaje implements Destruible {
-    public Extraterrestre(String nombre, Escenario e, Posicion p) {
-        super(nombre, e, p);
+public class Extraterrestre extends Elemento implements Destruible {
+
+    public Extraterrestre(Escenario e, Posicion p) {
+        super(e, p);
     }
 
     @Override

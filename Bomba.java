@@ -6,6 +6,10 @@ public class Bomba extends Elemento implements Destruible {
         this.radio = r;
     }
 
+    public int getRadio() {
+        return radio;
+    }
+
     public void explotar() {
         System.out.println("Explotando bomba!!");
         escenario.destruirElementos(posicion, radio);
@@ -16,3 +20,4 @@ public class Bomba extends Elemento implements Destruible {
         return "Bomba destruida";
     }
 }
+
